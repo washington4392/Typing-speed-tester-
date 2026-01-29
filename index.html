@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed checker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>⌨ Typing Speed Test</h2>
+
+      <div class="text-box" id="text-display"></div>
+
+      <textarea
+        id="input"
+        placeholder="Start typing here..."
+        disabled
+      ></textarea>
+
+      <div class="stats">
+        <div>
+          <h4>Time</h4>
+          <p id="time">60</p>
+        </div>
+        <div>
+          <h4>WPM</h4>
+          <p id="wpm">0</p>
+        </div>
+        <div>
+          <h4>Accuracy</h4>
+          <p id="accuracy">0%</p>
+        </div>
+      </div>
+
+      <button id="start-btn">Start Test</button>
+      <button id="restart-btn">Restart</button>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
